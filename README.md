@@ -1,3 +1,5 @@
+> This is a modified version of [Sunbird](https://github.com/sunbird-tools/sunbird), not affiliated with it. See [docs/fork.md](docs/fork.md) for what differs and how to build it.
+
 <div align="center">
 
 <picture>
